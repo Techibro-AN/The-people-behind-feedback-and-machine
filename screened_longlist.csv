@@ -1,0 +1,116 @@
+field,name,reason
+Control,James Clerk Maxwell,precursor: principal contribution before 1926
+Control,Edward J. Routh,precursor: principal contribution before 1926
+Control,Adolf Hurwitz,precursor: principal contribution before 1926
+Control,Ivan A. Vyshnegradsky,precursor: principal contribution before 1926
+Control,Aleksandr M. Lyapunov,precursor: principal contribution before 1926
+Control,Nicolas Minorsky,precursor: principal contribution before 1926
+Control,Harry Nyquist,"industrial career (Bell Labs): context, not ranked"
+Control,Harold S. Black,"industrial career (Bell Labs): context, not ranked"
+Control,John G. Ziegler,"industrial career: context, not ranked"
+Control,Nathaniel B. Nichols,"industrial career: context, not ranked"
+Control,Walter R. Evans,"industrial career: context, not ranked"
+Control,Stanley F. Schmidt,"government laboratory (NASA Ames): context, not ranked"
+Control,Jacques Richalet,"industrial originators of MPC: context, not ranked"
+Control,Charles R. Cutler,"industrial originators of MPC: context, not ranked"
+Control,Bradford W. Parkinson,principal contribution is satellite-navigation system architecture (adjacent field)
+Control,Richard S. Sutton,field fit: artificial intelligence (reinforcement learning)
+Control,Andrew G. Barto,field fit: artificial intelligence (reinforcement learning)
+Control,Paul J. Werbos,government agency career
+Control,Ronald A. Howard,field fit: decision analysis and operations research
+Control,Boris T. Polyak,field fit: optimisation
+Control,Arkadi Nemirovski,field fit: optimisation
+Control,Yurii Nesterov,field fit: optimisation
+Control,Frank P. Kelly,field fit: networking (congestion control)
+Control,Steven H. Low,field fit: networking (congestion control)
+Control,Van Jacobson,field fit: networking (congestion control)
+Control,Munther A. Dahleh,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Alexandre Megretski,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Laurent El Ghaoui,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Michel Gevers,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Torsten Söderström,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Petre Stoica,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Bart De Moor,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Michel Verhaegen,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Huibert Kwakernaak,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Alessandro Astolfi,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Laurent Praly,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Riccardo Marino,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Panos J. Antsaklis,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Dragoslav D. Šiljak,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Leonid Fridman,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Han-Fu Chen,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Daizhan Cheng,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Christos G. Cassandras,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Stéphane Lafortune,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Eduardo F. Camacho,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Lorenz T. Biegler,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Babatunde A. Ogunnaike,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,W. Harmon Ray,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Dale E. Seborg,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Thomas F. Edgar,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Lino Guzzella,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Roman Hovorka,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Boris P. Kovatchev,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Iven Mareels,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Hebertt Sira-Ramírez,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Rogelio Lozano,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Katsuhiko Ogata,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Benjamin C. Kuo,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Richard C. Dorf,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,John G. Truxal,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,John Zaborszky,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Elijah Polak,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Mark A. Aizerman,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Anatolii I. Lur'e,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Aleksandr M. Letov,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Aleksandr A. Feldbaum,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Control,Ruslan L. Stratonovich,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,George C. Devol,"industrial career: context, not ranked"
+Robotics,Joseph F. Engelberger,"industrial career: context, not ranked"
+Robotics,Seiuemon Inaba,"industrial career: context, not ranked"
+Robotics,Frank Wang,"industrial career: context, not ranked"
+Robotics,Victor Scheinman,no university professorship found (Stanford staff; industry)
+Robotics,John J. Craig,no sustained university professorship found
+Robotics,Antal K. Bejczy,government laboratory (JPL)
+Robotics,Paul G. Backes,government laboratory (JPL)
+Robotics,Eric T. Baumgartner,government laboratory (JPL)
+Robotics,Larry H. Matthies,government laboratory (JPL)
+Robotics,Charles A. Rosen,industrial research career
+Robotics,Hiroaki Kitano,industrial research career
+Robotics,Nils J. Nilsson,field fit: artificial intelligence (Reddy founded the CMU Robotics Institute)
+Robotics,Marvin Minsky,field fit: artificial intelligence (Reddy founded the CMU Robotics Institute)
+Robotics,John McCarthy,field fit: artificial intelligence (Reddy founded the CMU Robotics Institute)
+Robotics,Raj Reddy,field fit: artificial intelligence (Reddy founded the CMU Robotics Institute)
+Robotics,Georges Giralt,research-institute career without a sustained professorship
+Robotics,Jean-Paul Laumond,research-institute career without a sustained professorship
+Robotics,Shuuji Kajita,research-institute career without a sustained professorship
+Robotics,Henrik I. Christensen,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Gaurav S. Sukhatme,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Lynne E. Parker,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Josh Bongard,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Mark Yim,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Rüdiger Dillmann,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Giorgio Metta,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Kazuhiro Kosuge,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Minoru Asada,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Jessica K. Hodgins,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Peter K. Allen,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Gregory D. Hager,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Kostas Daniilidis,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Pierre E. Dupont,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Andy Ruina,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Robert B. McGhee,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,J. Y. S. Luh,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Tzyh-Jong Tarn,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Aristides A. G. Requicha,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Yoky Matsuoka,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Masayuki Inaba,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Kyu-Jin Cho,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Oliver Brock,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Cyrill Stachniss,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Paolo Fiorini,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Gregory S. Chirikjian,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Anca D. Dragan,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Dorsa Sadigh,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
+Robotics,Marc Toussaint,not short-listed in the preliminary screen (authors' judgement); candidates for future re-scoring
